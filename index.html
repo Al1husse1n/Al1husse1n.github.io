@@ -31,10 +31,10 @@
     "https://t.me/Al1_hus"
   ],
   "knowsAbout": [
-    "Python", "FastAPI", "Django", "Node.js", "Express.js", "React.js",
+    "Python", "FastAPI", "Django", "Node.js", "Express.js", "React", "TypeScript", "Vite", "Tailwind CSS",
     "PostgreSQL", "pgvector", "MariaDB", "MySQL", "MongoDB", "Redis",
-    "LangGraph", "LangChain", "LangSmith", "RAG", "LLMs", "Docker",
-    "SQLAlchemy", "asyncpg", "Prisma", "WebSockets", "Celery"
+    "LangGraph", "LangChain", "LangSmith", "Cohere", "Gemini", "Groq", "RAG", "LLMs",
+    "Docker", "Nginx", "GitHub Actions", "SQLAlchemy", "Alembic", "asyncpg", "Prisma", "WebSockets", "Celery"
   ]
 }
 </script>
@@ -738,28 +738,6 @@ dialog.case-dialog::backdrop{
       </div>
 
       <div class="exp-list">
-        <button type="button" class="exp-card" data-modal-kind="experience" data-modal-id="vantage" aria-haspopup="dialog">
-          <div class="exp-side">
-            <span class="exp-type">AI Engineering</span>
-            <span class="impact-badge">10+ hrs/wk saved</span>
-          </div>
-          <div class="exp-main">
-            <div class="exp-top">
-              <div>
-                <h3>Freelance AI Engineer</h3>
-                <div class="exp-org">Vantage Travel and Tour</div>
-              </div>
-              <span class="cue">Deep dive
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-              </span>
-            </div>
-            <p>Architected an end-to-end RAG pipeline for accounting operations, automating lookup, invoice reconciliation, and policy Q&amp;A across 200+ unstructured financial PDFs and ledgers with verified citations.</p>
-            <ul class="tags">
-              <li>LangGraph</li><li>LangSmith</li><li>FastAPI</li><li>PostgreSQL</li><li>pgvector</li><li>Qwen 2.5</li>
-            </ul>
-          </div>
-        </button>
-
         <button type="button" class="exp-card" data-modal-kind="experience" data-modal-id="diga" aria-haspopup="dialog">
           <div class="exp-side">
             <span class="exp-type">Backend Engineering</span>
@@ -796,7 +774,39 @@ dialog.case-dialog::backdrop{
 
       <div class="proj-list">
 
-        <!-- Project 1: PGRetry (PyPI package!) -->
+        <!-- Project 1: Agentic RAG Platform -->
+        <article class="proj-card" tabindex="0" role="button" data-modal-kind="project" data-modal-id="ragops" aria-haspopup="dialog" aria-label="Agentic RAG Platform — Open case study">
+          <div class="proj-head">
+            <div class="proj-title-wrap">
+              <div class="proj-title-line">
+                <h3>Agentic RAG Platform</h3>
+                <span class="proj-cat">Full-Stack AI &amp; Operator Console</span>
+              </div>
+            </div>
+            <span class="cue">Case study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </span>
+          </div>
+          <p class="proj-desc">Full-stack LangGraph + FastAPI RAG system featuring pgvector retrieval, Cohere reranking, PostgreSQL-persisted SSE streaming, HITL escalation to an RBAC Audit Queue with Telegram alerts, a fast-path Golden Q&amp;A semantic cache, React 19 / TypeScript console, and 4-metric LangSmith evaluations.</p>
+          <ul class="tags">
+            <li>LangGraph</li><li>FastAPI</li><li>pgvector</li><li>Cohere</li><li>React 19</li><li>TypeScript</li><li>LangSmith</li><li>Docker</li>
+          </ul>
+          <div class="proj-actions">
+            <div class="btn-group">
+              <a class="act-btn act-gh" href="https://github.com/Al1husse1n/ragops-studio" target="_blank" rel="noopener noreferrer" data-no-modal>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z"/></svg>
+                GitHub
+                <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <span class="details-btn" aria-hidden="true">
+              Read specs
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </article>
+
+        <!-- Project 2: PGRetry (PyPI package!) -->
         <article class="proj-card" tabindex="0" role="button" data-modal-kind="project" data-modal-id="pgretry" aria-haspopup="dialog" aria-label="PGRetry — Open case study">
           <div class="proj-head">
             <div class="proj-title-wrap">
@@ -989,7 +999,7 @@ dialog.case-dialog::backdrop{
             Web &amp; API Engineering
           </h3>
           <ul class="tags">
-            <li>Python</li><li>FastAPI</li><li>Django</li><li>Node.js</li><li>Express.js</li><li>React.js</li><li>REST APIs</li><li>WebSockets</li><li>Celery</li>
+            <li>Python</li><li>FastAPI</li><li>Django</li><li>Node.js</li><li>Express.js</li><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>WebSockets</li><li>Celery</li>
           </ul>
         </div>
 
@@ -999,7 +1009,7 @@ dialog.case-dialog::backdrop{
             AI, LLMs &amp; Infrastructure
           </h3>
           <ul class="tags">
-            <li>LangGraph</li><li>LangChain</li><li>LangSmith</li><li>RAG Pipelines</li><li>Prompt Engineering</li><li>Docker</li><li>Linux</li><li>Bash</li>
+            <li>LangGraph</li><li>LangChain</li><li>LangSmith</li><li>Cohere</li><li>RAG Pipelines</li><li>Docker</li><li>Nginx</li><li>GitHub Actions</li><li>Linux</li>
           </ul>
         </div>
 
@@ -1009,7 +1019,7 @@ dialog.case-dialog::backdrop{
             Databases &amp; Caching
           </h3>
           <ul class="tags">
-            <li>PostgreSQL</li><li>pgvector</li><li>MariaDB</li><li>MySQL</li><li>MongoDB</li><li>Redis (Cache &amp; Vector)</li><li>SQLAlchemy</li><li>asyncpg</li><li>Prisma</li>
+            <li>PostgreSQL</li><li>pgvector</li><li>MariaDB</li><li>MySQL</li><li>MongoDB</li><li>Redis (Upstash &amp; Cache)</li><li>SQLAlchemy</li><li>Alembic</li><li>asyncpg</li><li>Prisma</li>
           </ul>
         </div>
 
@@ -1019,7 +1029,7 @@ dialog.case-dialog::backdrop{
             Data &amp; Evaluation
           </h3>
           <ul class="tags">
-            <li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>LangSmith Evals</li><li>Qwen 2.5</li><li>Gemini</li>
+            <li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>LangSmith Evals</li><li>Gemini</li><li>Groq</li>
           </ul>
         </div>
       </div>
@@ -1267,36 +1277,6 @@ const ICON_CHAT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
 const MODAL_DATA={
   experience:[
     {
-      id:'vantage',
-      eyebrow:'Experience Deep Dive',
-      title:'Freelance AI Engineer',
-      sub:'Vantage Travel and Tour · Production RAG Pipeline',
-      facts:[
-        {k:'Engagement',v:'Freelance AI Engineer'},
-        {k:'Corpus Scale',v:'200+ Financial PDFs & Ledgers'},
-        {k:'Measured Impact',v:'10+ Hours Saved / Week'}
-      ],
-      sections:[
-        {
-          h:'Business Context',
-          p:'The accounting department spent hours every week manually cross-referencing unstructured financial PDFs, vendor invoices, and policy ledgers to verify reconciliations and answer internal compliance questions.'
-        },
-        {
-          h:'Architecture & Engineering',
-          bullets:[
-            '<strong>End-to-End RAG Orchestration:</strong> Built a stateful retrieval and reasoning workflow using <strong>LangGraph</strong> and <strong>FastAPI</strong> tailored for accounting document lookup and invoice reconciliation.',
-            '<strong>Vector Search &amp; Embeddings:</strong> Indexed 200+ unstructured PDFs and financial ledgers into <strong>PostgreSQL (pgvector)</strong> powered by <strong>Qwen3-Embedding-0.6B</strong>.',
-            '<strong>Grounded Generation &amp; Observability:</strong> Served answers with <strong>Qwen 2.5</strong> and instrumented full trace/evaluation loops via <strong>LangSmith</strong> to maintain high citation accuracy.'
-          ]
-        },
-        {
-          h:'Outcome',
-          p:'Cut repetitive manual cross-referencing by more than 10 hours per week while giving accountants verifiable, source-cited answers they could audit directly against original ledgers.'
-        }
-      ],
-      tags:['LangGraph','LangSmith','FastAPI','PostgreSQL','pgvector','Qwen 2.5','Qwen3-Embedding-0.6B']
-    },
-    {
       id:'diga',
       eyebrow:'Experience Deep Dive',
       title:'Backend Engineer',
@@ -1328,6 +1308,40 @@ const MODAL_DATA={
     }
   ],
   project:[
+    {
+      id:'ragops',
+      eyebrow:'Project Case Study',
+      title:'Agentic RAG Platform',
+      sub:'Full-Stack AI & Operator Console',
+      facts:[
+        {k:'Architecture',v:'LangGraph · FastAPI · React 19'},
+        {k:'Retrieval & Cache',v:'pgvector · Cohere · Golden Q&A'},
+        {k:'Evals & Ops',v:'LangSmith 4-Metric · HITL · Docker'}
+      ],
+      links:{
+        github:{href:'https://github.com/Al1husse1n/ragops-studio'}
+      },
+      sections:[
+        {
+          h:'The Problem',
+          p:'Production RAG systems rarely fail cleanly—uncited hallucinations, weak retrieval, and unanswered edge cases erode user trust unless operators have real-time escalation, instant knowledge-base hotfixes, and objective evaluation metrics.'
+        },
+        {
+          h:'Architecture & What I Built',
+          bullets:[
+            '<strong>Multi-Agent RAG &amp; Streaming:</strong> Engineered a <strong>LangGraph + FastAPI</strong> pipeline with intent routing, query decomposition, <strong>pgvector</strong> retrieval, <strong>Cohere</strong> reranking, answer validation, and SSE-over-POST token/stage streaming persisted via PostgreSQL (<code>AsyncPostgresSaver</code>).',
+            '<strong>HITL Escalation &amp; Golden Q&amp;A Cache:</strong> Implemented low-confidence and failure-cause escalation to an RBAC-protected Audit Queue with real-time <strong>Telegram</strong> alerts, one-click promotion to a fast-path Golden Q&amp;A semantic cache, and background <code>.pdf</code>/<code>.docx</code>/<code>.txt</code> indexing.',
+            '<strong>Dual-Zone Frontend:</strong> Built a <strong>React 19 + TypeScript + Vite</strong> SPA with an end-user chat interface (collapsible citations, stream abort) and <code>/ops/*</code> admin views for audit resolution, knowledge-base management, and Golden Q&amp;A testing.',
+            '<strong>Evaluation, Testing &amp; DevOps:</strong> Added a 4-metric <strong>LangSmith</strong> LLM-as-judge evaluation suite (<code>context_recall</code>, <code>context_precision</code>, <code>faithfulness</code>, <code>answer_relevance</code>), <code>slowapi</code> rate limiting (Upstash Redis + in-memory fallback), env-configured CORS, <code>/health</code> DB/pgvector readiness checks, pytest/Pyright/Vite CI, and multi-container Docker Compose (pgvector + FastAPI + Nginx).'
+          ]
+        },
+        {
+          h:'Verification & Result',
+          p:'Delivers an end-to-end, observable RAG platform where failing or low-confidence answers automatically escalate to human operators and become one-click verified Golden Q&amp;A overrides—backed by automated CI and containerized deployment.'
+        }
+      ],
+      tags:['Python 3.13','FastAPI','LangGraph','LangChain','PostgreSQL (pgvector)','SQLAlchemy','Alembic','Cohere','Gemini/Groq','React 19','TypeScript','Vite','Tailwind CSS','Nginx','Docker','GitHub Actions','LangSmith']
+    },
     {
       id:'pgretry',
       eyebrow:'Project Case Study',
@@ -1510,12 +1524,16 @@ const mBody=document.getElementById('modal-body');
 const mTags=document.getElementById('modal-tags');
 const mScroll=document.getElementById('modal-scroll');
 
+const mPrev=document.getElementById('modal-prev');
+const mNext=document.getElementById('modal-next');
+
 let activeKind=null,activeIndex=0,lastTrigger=null;
 
 function renderModal(kind,index,dir=0){
   const list=MODAL_DATA[kind];
   const item=list[index];
   activeKind=kind;activeIndex=index;
+  mPrev.hidden=mNext.hidden=list.length<=1;
 
   const prevHeight=dialog.open?dialog.offsetHeight:0;
   mEyebrow.textContent=`${item.eyebrow} · 0${index+1} / 0${list.length}`;
